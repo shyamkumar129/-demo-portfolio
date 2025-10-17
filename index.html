@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+       } 
+       .logo-parent{
+            width: 10%;
+       }
+       .navbar-links{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+       }
+       .navbar-links a{
+            color: black;
+            text-decoration: none;
+            font-size: 1.3rem;
+       }
+       .lets-talk{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        width: 8%;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 25px;
+       }
+       .lets-talk:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+       }
+       .web-developer-container{
+        font-family: sans-serif;
+        background-color: #00ffff22;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+       }
+       .web-developer{
+        width: 40%;
+       }
+       .web-developer h1{
+        font-size: 2.3rem;
+       }
+       .web-developer p{
+        text-align: justify;
+       }
+       .my-profile{
+        width: 40%;
+       }
+       .web-developer-links a{
+        background-color:cadetblue;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 10px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+            <img src="data:image/png;base64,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" 
+            width="50px" height="50px" alt="">
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skill</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonial</a>
+        </div>
+        <a href="" class="lets-talk">Lets Talk</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a web developer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, totam magnam est eligendi vitae illo ex, commodi ad</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/Hero_right_img.png" alt="">
+    </div>
+
+</body>
+
+</html>
